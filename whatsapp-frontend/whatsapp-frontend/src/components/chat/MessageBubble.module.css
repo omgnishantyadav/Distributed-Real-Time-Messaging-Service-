@@ -1,0 +1,98 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  animation: messageIn 0.2s ease forwards;
+  max-width: 68%;
+}
+
+.mine {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.theirs {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.senderName {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 3px;
+  padding-left: 4px;
+}
+
+.bubble {
+  position: relative;
+  padding: 8px 12px 6px;
+  border-radius: 12px;
+  max-width: 100%;
+  word-wrap: break-word;
+  box-shadow: var(--shadow-sm);
+}
+
+.sentBubble {
+  background: var(--sent-bubble);
+  border-bottom-right-radius: 3px;
+  border: 1px solid rgba(0, 212, 170, 0.15);
+}
+
+.receivedBubble {
+  background: var(--received-bubble);
+  border-bottom-left-radius: 3px;
+  border: 1px solid var(--border);
+}
+
+.text {
+  font-size: 14px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.time {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.tick {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.tick.read {
+  color: var(--accent);
+}
+
+.deleteBtn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 6px;
+  cursor: pointer;
+  color: var(--danger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  animation: fadeIn 0.15s ease;
+}
+
+.deleteBtn:hover {
+  background: rgba(255, 71, 87, 0.15);
+  border-color: var(--danger);
+}
